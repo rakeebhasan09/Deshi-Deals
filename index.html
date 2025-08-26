@@ -16,6 +16,12 @@
 			rel="stylesheet"
 			href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
 		/>
+		<!-- Daisyui CDN -->
+		<link
+			href="https://cdn.jsdelivr.net/npm/daisyui@5"
+			rel="stylesheet"
+			type="text/css"
+		/>
 		<!-- Tailwind CDN -->
 		<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 		<style>
@@ -28,7 +34,7 @@
 			}
 		</style>
 	</head>
-	<body class="bg-[#F8F8F8]">
+	<body class="bg-[#F8F8F8] relative">
 		<header class="py-5">
 			<a href="index.html">
 				<img
@@ -844,7 +850,8 @@
 			<!-- PRODUCTS AREA END -->
 		</main>
 
-		<!-- Confirmation Popup -->
+		<!-- Open the modal using ID.showModal() method -->
+		<dialog id="my_modal_1" class="modal"></dialog>
 
 		<script src="./index.js"></script>
 	</body>

@@ -100,8 +100,48 @@ document.getElementById("place-order").addEventListener("click", function () {
 		transactionID !== "" &&
 		address !== ""
 	) {
-		alert("Thanks For Support US.");
+		const modalContainer = document.getElementById("my_modal_1");
+		modalContainer.innerHTML = `
+			<div class="modal-box">
+				<div>
+					<img class='w-[60px] block mx-auto' src='./images/success-iocn.png'/>
+				</div>
+				<p class="py-4 text-center text-[30px] md:text-6xl">
+					Order Placed!
+				</p>
+				<div class="modal-action">
+					<form method="dialog">
+						<!-- if there is a button in form, it will close the modal -->
+						<button id='successPopupClose' class="btn">Close</button>
+					</form>
+				</div>
+			</div>
+		`;
+		document
+			.getElementById("successPopupClose")
+			.addEventListener("click", function () {
+				console.log("successPopupClose btn clicked.");
+				window.location.href = "index.html";
+			});
+		my_modal_1.showModal();
 	} else {
-		alert("Fill the from correctly.");
+		const modalContainer = document.getElementById("my_modal_1");
+		modalContainer.innerHTML = `
+			<div class="modal-box">
+				<div>
+					<img class='w-[60px] block mx-auto' src='./images/red-cross-mark.png'/>
+				</div>
+				<p class="py-4 text-center text-[30px] md:text-6xl">
+					Failed.
+				</p>
+				<div class="modal-action">
+					<form method="dialog">
+						<!-- if there is a button in form, it will close the modal -->
+						<button class="btn">Close</button>
+					</form>
+				</div>
+			</div>
+		`;
+		my_modal_1.showModal();
 	}
 });
