@@ -32,7 +32,7 @@
 		<header class="py-5">
 			<a href="index.html">
 				<img
-					class="w-[363px] block mx-auto"
+					class="w-[150px] md:w-[180px] lg:w-[230px] xl:w-[363px] block mx-auto"
 					src="images/main-logo.png"
 					alt=""
 				/>
@@ -41,16 +41,19 @@
 		<main>
 			<!-- HERO AREA START -->
 			<section class="bg-gradient-to-b from-white to-[#F6DDEA]">
-				<div class="container mx-auto">
-					<div class="hero-wrpper pt-[148px]">
+				<div class="container px-5 mx-auto">
+					<div
+						class="hero-wrpper pt-12 md:pt-16 lg:pt-[100px] xl:pt-[148px]"
+					>
 						<h2
-							class="text-[#111] text-[58px] font-bold text-center leading-[110%]"
+							class="text-[#111] text-[25px] md:text-[35px] lg:text-[45px] xl:text-[58px] font-bold text-center leading-[110%]"
 						>
-							Purchase TK 200 or above & get <br />
+							Purchase TK 200 or above & get
+							<br class="hidden md:block" />
 							<span class="text-[#E527B2]">20% off</span>
 						</h2>
 						<ul
-							class="flex items-center justify-center gap-x-10 mt-10"
+							class="flex flex-col md:flex-row items-center justify-center gap-x-10 gap-y-5 mt-5 md:mt-10"
 						>
 							<li class="text-[#111] text-[24px] font-medium">
 								Use Promo Code
@@ -62,7 +65,7 @@
 							</li>
 						</ul>
 						<img
-							class="block mx-auto translate-y-[80px]"
+							class="block mx-auto translate-y-[25px] md:translate-y-[50px] lg:translate-y-[80px]"
 							src="images/hero-image.png"
 							alt=""
 						/>
@@ -72,20 +75,28 @@
 			<!-- HERO AREA END -->
 
 			<!-- PRODUCTS AREA START -->
-			<section class="pt-[248px] pb-[312px]">
-				<div class="container mx-auto">
-					<div class="grid grid-cols-12">
-						<div class="col-span-8">
-							<div class="flex flex-col gap-y-14">
+			<section
+				class="py-11 md:pt-20 md:pb-20 lg:pt-[120px] lg:pb-[150px] xl:pt-[248px] xl:pb-[312px]"
+			>
+				<div class="container px-5 mx-auto">
+					<div class="grid lg:grid-cols-12 md:gap-x-7">
+						<div class="lg:col-span-8 xl:col-span-8">
+							<!-- All Products Row -->
+							<div
+								id="products-rows"
+								class="flex flex-col gap-y-5 md:gap-y-7 lg:gap-y-14"
+							>
 								<!-- Single Row -->
 								<div>
 									<h3
-										class="text-black text-[40px] font-semibold mb-8"
+										class="text-black text-[25px] md:text-[40px] font-semibold mb-3 lg:mb-8"
 									>
 										Kitchenware
 									</h3>
 									<!-- Products Row -->
-									<div class="grid grid-cols-3 gap-x-6">
+									<div
+										class="grid md:grid-cols-2 md:gap-y-5 xl:grid-cols-3 gap-x-6 gap-y-4"
+									>
 										<!-- Single Product -->
 										<div
 											class="p-5 bg-white rounded-lg flex flex-col"
@@ -265,12 +276,14 @@
 								<!-- Single Row -->
 								<div>
 									<h3
-										class="text-black text-[40px] font-semibold mb-8"
+										class="text-black text-[25px] md:text-[40px] font-semibold mb-3 lg:mb-8"
 									>
 										Sportswear
 									</h3>
 									<!-- Products Row -->
-									<div class="grid grid-cols-3 gap-x-6">
+									<div
+										class="grid md:grid-cols-2 md:gap-y-5 xl:grid-cols-3 gap-x-6 gap-y-4"
+									>
 										<!-- Single Product -->
 										<div
 											class="p-5 bg-white rounded-lg flex flex-col"
@@ -450,12 +463,14 @@
 								<!-- Single Row -->
 								<div>
 									<h3
-										class="text-black text-[40px] font-semibold mb-8"
+										class="text-black text-[25px] md:text-[40px] font-semibold mb-3 lg:mb-8"
 									>
 										Furniture
 									</h3>
 									<!-- Products Row -->
-									<div class="grid grid-cols-3 gap-x-6">
+									<div
+										class="grid md:grid-cols-2 md:gap-y-5 xl:grid-cols-3 gap-x-6 gap-y-4"
+									>
 										<!-- Single Product -->
 										<div
 											class="p-5 bg-white rounded-lg flex flex-col"
@@ -633,15 +648,100 @@
 									</div>
 								</div>
 							</div>
+							<!-- User Information To Shipping Product -->
+							<div id="shipping-address-form" class="hidden">
+								<h3
+									class="text-black text-[25px] md:text-[40px] font-semibold mb-3 lg:mb-8"
+								>
+									Please, Fill the from correctly to get your
+									desiar product.
+								</h3>
+								<div class="flex flex-col gap-5">
+									<!-- Input Row -->
+									<div class="grid md:grid-cols-2 gap-4">
+										<div>
+											<input
+												type="text"
+												placeholder="First Name"
+												id="FirstName"
+												class="w-full bg-white py-3 px-4 rounded-lg border-[1px] border-[#ccc] focus:outline-none"
+											/>
+										</div>
+										<div>
+											<input
+												type="text"
+												placeholder="Last Name"
+												id="lastName"
+												class="w-full bg-white py-3 px-4 rounded-lg border-[1px] border-[#ccc] focus:outline-none"
+											/>
+										</div>
+									</div>
+									<!-- Input Row -->
+									<div class="grid md:grid-cols-2 gap-4">
+										<div>
+											<input
+												type="text"
+												placeholder="example@gmail.com"
+												id="email"
+												class="w-full bg-white py-3 px-4 rounded-lg border-[1px] border-[#ccc] focus:outline-none"
+											/>
+										</div>
+										<div>
+											<input
+												type="text"
+												placeholder="01xxxxxxxxx"
+												id="mobile"
+												class="w-full bg-white py-3 px-4 rounded-lg border-[1px] border-[#ccc] focus:outline-none"
+											/>
+										</div>
+									</div>
+									<!-- Input Row -->
+									<div class="grid md:grid-cols-2 gap-4">
+										<div>
+											<input
+												type="text"
+												placeholder="Payment Method (bkash / nagod / roket / upay)"
+												id="PaymentMethod"
+												class="w-full bg-white py-3 px-4 rounded-lg border-[1px] border-[#ccc] focus:outline-none"
+											/>
+										</div>
+										<div>
+											<input
+												type="text"
+												placeholder="Type Transaction ID"
+												id="TransactionID"
+												class="w-full bg-white py-3 px-4 rounded-lg border-[1px] border-[#ccc] focus:outline-none"
+											/>
+										</div>
+									</div>
+									<!-- Input Row -->
+									<div>
+										<textarea
+											placeholder="Type Your Full Address."
+											class="w-full resize-none bg-white py-3 px-4 rounded-lg border-[1px] border-[#ccc] focus:outline-none"
+											id="shippingAddress"
+											rows="10px"
+										></textarea>
+									</div>
+									<div>
+										<button
+											id="place-order"
+											class="capitalize bg-[#E527B2] w-full text-white text-[18px] py-3 font-semibold cursor-pointer rounded-lg"
+										>
+											Place Order
+										</button>
+									</div>
+								</div>
+							</div>
 						</div>
 						<!-- White Space Div -->
-						<div class="col-span-1 h-[300px]"></div>
-						<div class="col-span-3">
+						<div class="hidden xl:block xl:col-span-1"></div>
+						<div class="lg:col-span-4 xl:col-span-3">
 							<!-- White Space -->
 							<h3
-								class="text-transparent text-[40px] font-semibold mb-8"
+								class="text-[40px] text-transparent font-semibold md:mb-8"
 							>
-								Transparent Text
+								T
 							</h3>
 							<!-- Have Coupon Div -->
 							<div class="py-6 px-7 bg-white rounded-lg mb-11">
@@ -654,7 +754,7 @@
 									<input
 										class="text-[rgba(17,17,17,0.40)] text-[20px] w-[calc(100%-120px)] py-4 pl-[19px] border-[1px] border-[rgba(17,17,17,0.15)] rounded-[8px_0_0_8px] focus:outline-none"
 										type="text"
-										placeholder="Use D2O8M688"
+										placeholder="Coupon"
 										id="coupon-number"
 									/>
 									<button
@@ -663,6 +763,29 @@
 									>
 										Apply
 									</button>
+								</div>
+								<div>
+									<p
+										class="text-[#111] text-[18px] md:text-[24px] font-medium mb-2 mt-2"
+									>
+										Don't have any coupon?
+									</p>
+									<div
+										class="flex items-center justify-between"
+									>
+										<button
+											id="get-coupon"
+											class="py-3 px-5 bg-[#DF26AD] text-white rounded-lg font-semibold cursor-pointer"
+										>
+											Get Coupon
+										</button>
+										<p
+											id="show-coupon"
+											class="text-[#111] font-medium text-[18px] hidden"
+										>
+											D2c8A0
+										</p>
+									</div>
 								</div>
 							</div>
 							<!-- Cart List Div -->
@@ -720,7 +843,8 @@
 			</section>
 			<!-- PRODUCTS AREA END -->
 		</main>
-		<footer></footer>
+
+		<!-- Confirmation Popup -->
 
 		<script src="./index.js"></script>
 	</body>

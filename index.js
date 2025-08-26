@@ -45,10 +45,10 @@ for (const button of buttons) {
 // Calculate Discount
 const applyCouponBtn = document.getElementById("apply-coupon");
 applyCouponBtn.addEventListener("click", function () {
-	const myCoupon = "D2O8M688";
+	console.log("Apply Coupon Button Clicked.");
+	const myCoupon = "D2c8A0";
 	const couponCode = document.getElementById("coupon-number").value;
 	const totalPrice = document.getElementById("total-price").innerText;
-	const discountPrice = document.getElementById("discount").innerText;
 
 	if (myCoupon === couponCode) {
 		const discountedPrice = totalPrice - totalPrice * 0.1;
@@ -57,5 +57,51 @@ applyCouponBtn.addEventListener("click", function () {
 		).toFixed(2);
 		document.getElementById("paybale-total").innerText =
 			discountedPrice.toFixed(2);
+		document.getElementById("coupon-number").value = "";
+	}
+});
+
+// Generate Coupon Code
+document.getElementById("get-coupon").addEventListener("click", function () {
+	document.getElementById("show-coupon").classList.remove("hidden");
+});
+
+// Hide Products And Display User Information Form
+document.getElementById("make-parchase").addEventListener("click", function () {
+	const paybleAmount = document.getElementById("paybale-total").innerText;
+	if (paybleAmount > 0) {
+		document.getElementById("get-coupon").setAttribute("disabled", true);
+		document.getElementById("products-rows").classList.add("hidden");
+		document
+			.getElementById("shipping-address-form")
+			.classList.remove("hidden");
+		document.getElementById("make-parchase").style.display = "none";
+		return;
+	}
+});
+
+// Place Order
+document.getElementById("place-order").addEventListener("click", function () {
+	const firstName = document.getElementById("FirstName").value;
+	const lastName = document.getElementById("lastName").value;
+	const email = document.getElementById("email").value;
+	const phone = document.getElementById("mobile").value;
+	const paymentMethod = document.getElementById("PaymentMethod").value;
+	const transactionID = document.getElementById("TransactionID").value;
+	const address = document.getElementById("shippingAddress").value;
+
+	// Validation
+	if (
+		firstName !== "" &&
+		lastName !== "" &&
+		email !== "" &&
+		phone !== "" &&
+		paymentMethod !== "" &&
+		transactionID !== "" &&
+		address !== ""
+	) {
+		alert("Thanks For Support US.");
+	} else {
+		alert("Fill the from correctly.");
 	}
 });
