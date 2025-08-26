@@ -42,6 +42,10 @@ for (const button of buttons) {
 		document.getElementById("paybale-total").innerText = newTotal;
 	});
 }
+// Generate Coupon Code
+document.getElementById("get-coupon").addEventListener("click", function () {
+	document.getElementById("show-coupon").classList.remove("hidden");
+});
 // Calculate Discount
 const applyCouponBtn = document.getElementById("apply-coupon");
 applyCouponBtn.addEventListener("click", function () {
@@ -59,11 +63,7 @@ applyCouponBtn.addEventListener("click", function () {
 			discountedPrice.toFixed(2);
 		document.getElementById("coupon-number").value = "";
 	}
-});
-
-// Generate Coupon Code
-document.getElementById("get-coupon").addEventListener("click", function () {
-	document.getElementById("show-coupon").classList.remove("hidden");
+	document.getElementById("show-coupon").classList.add("hidden");
 });
 
 // Hide Products And Display User Information Form
